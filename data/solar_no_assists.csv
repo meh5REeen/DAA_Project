@@ -1,0 +1,53 @@
+# Same map as solar.csv, but with the three assumed gravity assists removed.
+# Used in Section 8 of the report to check routes against the published map.
+#
+# Solar system fuel map. Costs are delta-v in m/s, every edge is one-way.
+#
+# Source: cmglee (2024), "Solar system delta v map", Wikimedia Commons,
+#   https://commons.wikimedia.org/wiki/File:Solar_system_delta_v_map.svg
+#   (CC BY-SA 4.0; version of 20 April 2024, read on 21 December 2026).
+# Each positive cost is the sum of the map segments between the two places.
+# Aerobraking is ignored, so every hop is paid for with engine burns.
+#
+# A place means a parking orbit around that body (Earth = low Earth orbit).
+# Jupiter and Saturn mean the escape/capture point, since a low orbit costs far more.
+#
+from,to,cost
+Earth,Moon,3940
+Moon,Earth,3940
+Earth,Venus,6790
+Earth,Mars,5702
+Mars,Earth,5702
+Earth,Mercury,13107
+Mercury,Earth,13107
+Earth,Ceres,9431
+Ceres,Earth,9431
+Earth,Jupiter,6572
+Jupiter,Earth,6572
+Earth,Saturn,7709
+Saturn,Earth,7709
+Moon,Mars,3404
+Mars,Moon,3404
+Venus,Earth,6790
+Venus,Mars,6068
+Mars,Venus,6068
+Mercury,Venus,12913
+Mars,Phobos,1236
+Phobos,Mars,1236
+Phobos,Ceres,7773
+Ceres,Phobos,7773
+Mars,Ceres,7933
+Ceres,Mars,7933
+Mars,Jupiter,5074
+Jupiter,Mars,5074
+Ceres,Jupiter,6199
+Jupiter,Ceres,6199
+Jupiter,Ganymede,7496
+Ganymede,Jupiter,7496
+Jupiter,Europa,9468
+Europa,Jupiter,9468
+Ganymede,Europa,13128
+Europa,Ganymede,13128
+Saturn,Jupiter,1679
+Saturn,Titan,3715
+Titan,Saturn,3715
